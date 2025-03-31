@@ -53,3 +53,34 @@ Q : find the start point of the cycle
 .go
 //proven in class at 1:50:00, we can store the first meeting point of fast and slow pointer and then we can have another pointer which will start from head and move ahead by one in simultaneous to that we are also going move the meeting point by one and once both of them meet each other that's the start of the cycle.
 
+
+
+Some applications of Linked Lists in real life :
+
+Cache eviction policy :
+    
+Q : create an array representing cache showing the most recent and the least recent used element.
+
+.py
+#as cache have confined memory space, as elements come up, there wil be two cases whether the element is present or not. there will be two subcases in both if the cache is already full or not. Or vice-versa.
+
+ #input integer
+ newElement = int(scan())
+ if len(cache)==4 :
+    #integer x is present or not
+    if true :
+        #place x on top of cache and reorder
+    else :
+        #place x on top of cache and deleting the last element of cache
+ elif len(cache)<4 :
+    #integer x is present or not
+    if true :
+        #place x on top of cache and reorder
+    else :
+        #place x on top of cache
+
+
+
+
+
+
